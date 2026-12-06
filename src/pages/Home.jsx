@@ -270,16 +270,16 @@ export const Home = () => {
                   </div>
 
                   {/* Actions */}
-                  <div className="d-flex justify-content-between align-items-center pt-3 border-top">
+                  <div className="project-card-actions pt-3 border-top">
                     <button
                       onClick={() => setSelectedProject(project)}
                       className="btn btn-neutral-pill btn-sm"
                     >
-                      <Eye size={15} />
-                      <span>View Project Details</span>
+                      <Eye size={14} />
+                      <span>View Details</span>
                     </button>
 
-                    <div className="d-flex gap-2">
+                    <div className="project-card-actions-right">
                       {project.demoUrl && (
                         <a 
                           href={project.demoUrl} 

@@ -8,7 +8,7 @@ export const projectsData = [
     id: 5,
     title: "AI Customer Support & Document Automation",
     category: "ai",
-    categoryLabel: "Python, FastAPI, Gemini AI & React",
+    categoryLabel: "Python, FastAPI, Gemini AI & Next.js",
     badge: "Verified GitHub Project",
     type: "AI Customer Support & Workflow Automation",
     period: "2026",
@@ -29,8 +29,8 @@ export const projectsData = [
       { label: "Data Storage", value: "PostgreSQL" },
       { label: "Interface", value: "Dark & Light UI" }
     ],
-    techStack: ["Python", "FastAPI", "Google Gemini API", "PostgreSQL", "React", "Pytest", "Git & GitHub"],
-    tools: ["Python 3", "FastAPI", "Google Gemini API", "PostgreSQL", "React & Vite", "Pytest"],
+    techStack: ["Python", "FastAPI", "Google Gemini API", "PostgreSQL", "Next.js", "Pytest", "Git & GitHub"],
+    tools: ["Python 3", "FastAPI", "Google Gemini API", "PostgreSQL", "Next.js", "Pytest"],
     demoUrl: "https://ai-automation-placeholder.vercel.app",
     githubUrl: "https://github.com/balikisowyne01/AI_Automation"
   },

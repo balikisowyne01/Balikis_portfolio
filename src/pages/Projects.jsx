@@ -185,16 +185,16 @@ export const Projects = () => {
                   </div>
 
                   {/* Actions Bar */}
-                  <div className="d-flex justify-content-between align-items-center pt-3 border-top flex-wrap gap-2">
+                  <div className="project-card-actions pt-3 border-top">
                     <button
                       onClick={() => setActiveModalProject(project)}
                       className="btn btn-neutral-pill btn-sm"
                     >
-                      <Eye size={15} />
-                      <span>View Project Details</span>
+                      <Eye size={14} />
+                      <span>View Details</span>
                     </button>
 
-                    <div className="d-flex gap-2">
+                    <div className="project-card-actions-right">
                       {project.githubUrl && (
                         <a 
                           href={project.githubUrl} 
