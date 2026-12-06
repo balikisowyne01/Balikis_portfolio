@@ -6,32 +6,32 @@ import revenueByRegionImg from "../assets/projects/revenue_by_region.png";
 export const projectsData = [
   {
     id: 5,
-    title: "AI Support & Automation Workbench",
+    title: "AI Customer Support & Document Automation",
     category: "ai",
     categoryLabel: "Python, FastAPI, Gemini AI & React",
     badge: "Verified GitHub Project",
-    type: "Full-Stack AI Automation & RAG Platform",
+    type: "AI Customer Support & Workflow Automation",
     period: "2026",
-    client: "AI Customer Operations & Engineering",
-    summary: "Full-stack AI support automation workbench combining structured Gemini ticket triage, batch analytics, Policy RAG, Hybrid PostgreSQL pgvector PDF search, tool-calling support agents, and SSE streaming in a dark-mode React UI.",
-    desc: "Engineered a production-ready AI automation platform powered by FastAPI, Pydantic, Google Gemini API, PostgreSQL + pgvector, and a modern React + Vite frontend with Dark/Light mode. The platform performs structured single and concurrent batch ticket triage (category, urgency, sentiment, confidence, tags, auto-escalation, and draft replies), runs semantic Policy RAG with live knowledge-base CRUD, executes a multi-tool Gemini support agent (order status, refund eligibility, delivery estimates, escalation tickets), indexes PDF documents into pgvector for hybrid vector + full-text search, and streams real-time tokens via Server-Sent Events (SSE).",
-    impact: "Automated end-to-end support ticket triage, policy Q&A, and order lookup workflows with deterministic Pydantic schemas, live session analytics, and full pytest API test coverage.",
+    client: "Customer Operations & Support Automation",
+    summary: "An AI-powered customer support web application that automatically reads and sorts incoming customer messages, flags urgent issues, drafts replies, answers questions from company policies and uploaded PDFs, and checks order details in real time.",
+    desc: "Built a practical AI automation system designed to help businesses respond to customer inquiries faster and with fewer manual steps. Support teams can submit single or bulk customer messages to automatically categorize each issue (billing, bug, account, or feature request), detect urgency and customer tone, trigger escalation alerts for critical cases, and generate ready-to-send responses. Users can also manage company policies or upload PDF documents and ask plain-English questions to get factual answers with exact source citations, chat with an AI assistant that checks order status, refund eligibility, and delivery timelines, and track live ticket activity in a dark/light mode dashboard.",
+    impact: "Cuts down manual ticket sorting and repetitive support responses by automating issue classification, escalation routing, document Q&A, and order lookups in one unified workspace.",
     features: [
-      "Structured single & concurrent batch ticket triage with sentiment, confidence scoring, auto-escalation alerts, draft replies, and CSV export",
-      "Policy RAG engine with Gemini embeddings, cosine similarity scoring, embedding cache, and live Knowledge Base CRUD",
-      "Autonomous tool-calling support agent equipped with order lookup, 7-day refund eligibility, regional delivery estimator, and escalation ticketing",
-      "Hybrid PDF RAG pipeline combining 768-dimensional pgvector semantic search with PostgreSQL full-text keyword boosting",
-      "Modern React + Vite dashboard with Dark/Light mode toggle, live session analytics, and SSE token-by-token streaming studio"
+      "Automatic Ticket Sorting & Reply Drafting: reads single or bulk customer messages, assigns category and urgency, flags urgent escalations, drafts replies, and exports batch results to CSV",
+      "Company Policy Q&A: lets teams add or update company policies and get accurate answers grounded strictly in those policies",
+      "PDF Document Search: uploads PDF files, extracts and indexes their content in PostgreSQL, and answers questions with exact document references",
+      "Interactive Order Support Assistant: checks order delivery status, verifies 7-day refund eligibility, estimates delivery times by city, and logs escalation tickets",
+      "Live Dashboard & Dark Mode UI: tracks ticket volume, escalation rates, and category trends in real time with a clean dark/light mode interface and live streaming chat"
     ],
     metrics: [
-      { label: "Backend API", value: "FastAPI v2" },
-      { label: "AI Engine", value: "Gemini + RAG" },
-      { label: "Vector DB", value: "pgvector Hybrid" },
-      { label: "UI Theme", value: "Dark & Light" }
+      { label: "Core Focus", value: "Support & Docs" },
+      { label: "AI Capabilities", value: "Triage & Q&A" },
+      { label: "Data Storage", value: "PostgreSQL" },
+      { label: "Interface", value: "Dark & Light UI" }
     ],
-    techStack: ["Python", "FastAPI", "Google Gemini API", "PostgreSQL", "pgvector", "RAG", "React", "Pytest", "Git & GitHub"],
-    tools: ["Python 3", "FastAPI", "Google GenAI SDK", "PostgreSQL (pgvector)", "React & Vite", "Pytest"],
-    demoUrl: null,
+    techStack: ["Python", "FastAPI", "Google Gemini API", "PostgreSQL", "React", "Pytest", "Git & GitHub"],
+    tools: ["Python 3", "FastAPI", "Google Gemini API", "PostgreSQL", "React & Vite", "Pytest"],
+    demoUrl: "https://ai-automation-placeholder.vercel.app",
     githubUrl: "https://github.com/balikisowyne01/AI_Automation"
   },
   {
