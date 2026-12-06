@@ -5,6 +5,36 @@ import revenueByRegionImg from "../assets/projects/revenue_by_region.png";
 
 export const projectsData = [
   {
+    id: 5,
+    title: "AI Support & Automation Workbench",
+    category: "ai",
+    categoryLabel: "Python, FastAPI, Gemini AI & React",
+    badge: "Verified GitHub Project",
+    type: "Full-Stack AI Automation & RAG Platform",
+    period: "2026",
+    client: "AI Customer Operations & Engineering",
+    summary: "Full-stack AI support automation workbench combining structured Gemini ticket triage, batch analytics, Policy RAG, Hybrid PostgreSQL pgvector PDF search, tool-calling support agents, and SSE streaming in a dark-mode React UI.",
+    desc: "Engineered a production-ready AI automation platform powered by FastAPI, Pydantic, Google Gemini API, PostgreSQL + pgvector, and a modern React + Vite frontend with Dark/Light mode. The platform performs structured single and concurrent batch ticket triage (category, urgency, sentiment, confidence, tags, auto-escalation, and draft replies), runs semantic Policy RAG with live knowledge-base CRUD, executes a multi-tool Gemini support agent (order status, refund eligibility, delivery estimates, escalation tickets), indexes PDF documents into pgvector for hybrid vector + full-text search, and streams real-time tokens via Server-Sent Events (SSE).",
+    impact: "Automated end-to-end support ticket triage, policy Q&A, and order lookup workflows with deterministic Pydantic schemas, live session analytics, and full pytest API test coverage.",
+    features: [
+      "Structured single & concurrent batch ticket triage with sentiment, confidence scoring, auto-escalation alerts, draft replies, and CSV export",
+      "Policy RAG engine with Gemini embeddings, cosine similarity scoring, embedding cache, and live Knowledge Base CRUD",
+      "Autonomous tool-calling support agent equipped with order lookup, 7-day refund eligibility, regional delivery estimator, and escalation ticketing",
+      "Hybrid PDF RAG pipeline combining 768-dimensional pgvector semantic search with PostgreSQL full-text keyword boosting",
+      "Modern React + Vite dashboard with Dark/Light mode toggle, live session analytics, and SSE token-by-token streaming studio"
+    ],
+    metrics: [
+      { label: "Backend API", value: "FastAPI v2" },
+      { label: "AI Engine", value: "Gemini + RAG" },
+      { label: "Vector DB", value: "pgvector Hybrid" },
+      { label: "UI Theme", value: "Dark & Light" }
+    ],
+    techStack: ["Python", "FastAPI", "Google Gemini API", "PostgreSQL", "pgvector", "RAG", "React", "Pytest", "Git & GitHub"],
+    tools: ["Python 3", "FastAPI", "Google GenAI SDK", "PostgreSQL (pgvector)", "React & Vite", "Pytest"],
+    demoUrl: null,
+    githubUrl: "https://github.com/balikisowyne01/AI_Automation"
+  },
+  {
     id: 1,
     title: "Sales Performance Analysis",
     category: "python",
@@ -130,6 +160,7 @@ export const projectsData = [
 
 export const projectCategories = [
   { id: "all", label: "All Projects" },
+  { id: "ai", label: "AI & Automation" },
   { id: "python", label: "Python (NumPy & Pandas)" },
   { id: "sql", label: "SQL (MySQL & PostgreSQL)" },
   { id: "excel", label: "Microsoft Excel" }
