@@ -31,7 +31,7 @@ export const projectsData = [
     ],
     techStack: ["Python", "FastAPI", "Google Gemini API", "PostgreSQL", "Next.js", "Pytest", "Git & GitHub"],
     tools: ["Python 3", "FastAPI", "Google Gemini API", "PostgreSQL", "Next.js", "Pytest"],
-    demoUrl: "https://ai-automation-placeholder.vercel.app",
+    demoUrl: "https://cortex-desk-sand.vercel.app/",
     githubUrl: "https://github.com/balikisowyne01/AI_Automation"
   },
   {
