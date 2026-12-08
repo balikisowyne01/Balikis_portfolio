@@ -1,4 +1,4 @@
-import { X, ExternalLink, CheckCircle2, TrendingUp, Calendar, Building, Layers } from 'lucide-react';
+import { X, ExternalLink, CheckCircle2, TrendingUp, Calendar, Building, Layers, Server } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
 
 export const ProjectModal = ({ project, onClose }) => {
@@ -149,6 +149,17 @@ export const ProjectModal = ({ project, onClose }) => {
               <span>GitHub Repository</span>
             </a>
           )}
+          {project.apiUrl && (
+            <a 
+              href={project.apiUrl} 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="btn btn-outline-gradient"
+            >
+              <Server size={16} />
+              <span>Live Backend API</span>
+            </a>
+          )}
           {project.demoUrl && (
             <a 
               href={project.demoUrl} 
@@ -156,7 +167,7 @@ export const ProjectModal = ({ project, onClose }) => {
               rel="noopener noreferrer"
               className="btn btn-primary-gradient"
             >
-              <span>Live Dashboard / Demo</span>
+              <span>{project.apiUrl ? "Live Frontend App" : "Live Dashboard / Demo"}</span>
               <ExternalLink size={16} />
             </a>
           )}

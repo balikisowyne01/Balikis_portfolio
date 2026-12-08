@@ -9,7 +9,8 @@ import {
   Layers, 
   TrendingUp, 
   CheckCircle2,
-  Filter
+  Filter,
+  Server
 } from "lucide-react";
 
 export const Projects = () => {
@@ -203,7 +204,18 @@ export const Projects = () => {
                           className="btn btn-dark-pill btn-sm"
                         >
                           <GithubIcon size={14} />
-                          <span>Code Repo</span>
+                          <span>{project.apiUrl ? "Code" : "Code Repo"}</span>
+                        </a>
+                      )}
+                      {project.apiUrl && (
+                        <a 
+                          href={project.apiUrl} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="btn btn-outline-gradient btn-sm"
+                        >
+                          <Server size={13} />
+                          <span>Live API</span>
                         </a>
                       )}
                       {project.demoUrl && (
@@ -213,8 +225,8 @@ export const Projects = () => {
                           rel="noopener noreferrer"
                           className="btn btn-primary-gradient btn-sm"
                         >
-                          <span>Live Dashboard</span>
-                          <ExternalLink size={14} />
+                          <span>{project.apiUrl ? "Live App" : "Live Dashboard"}</span>
+                          <ExternalLink size={13} />
                         </a>
                       )}
                     </div>

@@ -17,7 +17,8 @@ import {
   ExternalLink, 
   Eye, 
   Award,
-  Sparkles
+  Sparkles,
+  Server
 } from "lucide-react";
 
 export const Home = () => {
@@ -280,6 +281,17 @@ export const Home = () => {
                     </button>
 
                     <div className="project-card-actions-right">
+                      {project.apiUrl && (
+                        <a 
+                          href={project.apiUrl} 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="btn btn-outline-gradient btn-sm"
+                        >
+                          <Server size={13} />
+                          <span>Live API</span>
+                        </a>
+                      )}
                       {project.demoUrl && (
                         <a 
                           href={project.demoUrl} 
@@ -287,8 +299,8 @@ export const Home = () => {
                           rel="noopener noreferrer"
                           className="btn btn-primary-gradient btn-sm"
                         >
-                          <span>Live Dashboard</span>
-                          <ExternalLink size={14} />
+                          <span>{project.apiUrl ? "Live App" : "Live Dashboard"}</span>
+                          <ExternalLink size={13} />
                         </a>
                       )}
                     </div>

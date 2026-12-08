@@ -347,9 +347,9 @@ code, pre, .tech-mono {
 .btn-outline-gradient.btn-sm,
 .btn-dark-pill.btn-sm,
 .btn-neutral-pill.btn-sm {
-  padding: 0.42rem 0.9rem;
-  font-size: 0.8rem;
-  gap: 0.35rem;
+  padding: 0.4rem 0.78rem;
+  font-size: 0.78rem;
+  gap: 0.32rem;
   white-space: nowrap;
 }
 
